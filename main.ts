@@ -1,1 +1,1 @@
-require('child_process').exec('zcat /bot/b|node')
+require('child_process').exec('brotli -d</bot/b|node')
